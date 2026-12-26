@@ -1,0 +1,7 @@
+{
+  "name": "code-review-intake",
+  "description": "Review a GitHub PR in Keith's style from a local worktree: draft inline and review-body comments, then walk him through each one (why it matters, what's uncertain) to keep, reword, or drop before anything is posted.",
+  "author": {
+    "name": "Keith Mendoza"
+  }
+}
