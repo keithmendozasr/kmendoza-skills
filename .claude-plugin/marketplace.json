@@ -1,0 +1,14 @@
+{
+  "name": "kmendoza-skills",
+  "description": "Keith Mendoza's Claude Code skills",
+  "owner": {
+    "name": "Keith Mendoza"
+  },
+  "plugins": [
+    {
+      "name": "code-review-intake",
+      "source": "./code-review-intake",
+      "description": "Draft a GitHub PR review from a local worktree, then decide on each comment before anything is posted."
+    }
+  ]
+}
